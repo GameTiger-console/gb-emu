@@ -1,0 +1,7 @@
+{
+    "name": "Game Boy",
+    "text": "Games from the SD card",
+    "accent": "#5a9c34",
+    "icon": "assets/icon.png",
+    "largeIcon": "assets/icon-large.png"
+}
